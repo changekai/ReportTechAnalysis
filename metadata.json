@@ -1,0 +1,5 @@
+{
+  "name": "AI 經理人簡報洞察系統",
+  "description": "自動分析經理人會議簡報 (PPTX/PDF)，提供技術研發與產業落地的洞察與建議。",
+  "requestFramePermissions": []
+}
